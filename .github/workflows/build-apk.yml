@@ -1,6 +1,12 @@
 name: Build Android APK
 
 on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+name: Build Android APK
+
+on:
   workflow_dispatch:
 
 jobs:
